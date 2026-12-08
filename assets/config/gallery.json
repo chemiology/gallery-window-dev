@@ -12,60 +12,15 @@
 },
 
   "currentExhibitions": [
-    {
-      "id": "E0012",
-      "title": "Avatar",
-      "hall": "hall82",
-      "hallTitle": "82관",
-      "order": 82,
-      "type": "photo",
-      "status": "current",
-      "hidden": true,
-      "artist": "김경수",
-      "images": ["001.jpg","002.jpg","003.jpg","004.jpg","005.jpg","006.jpg","007.jpg","008.jpg","009.jpg","010.jpg","011.jpg","012.jpg","013.jpg","014.jpg","015.jpg","016.jpg","017.jpg","018.jpg","019.jpg","020.jpg","021.jpg","022.jpg","023.jpg"],
-      "captions": [
-        "Avatar #01_2019",
-        "Avatar #02_2019",
-        "Avatar #03_2019",
-        "Avatar #04_2019",
-        "Avatar #05_2019",
-        "Avatar #06_2019",
-        "Avatar #07_2019",
-        "Avatar #10_2019",
-        "Avatar #12_2019",
-        "Avatar #13_2019",
-        "Avatar #21_2019",
-        "Avatar #22_2019",
-        "Avatar #24_2019",
-        "Avatar #25_2019",
-        "Avatar #26_2019",
-        "Avatar #29_2019",
-        "Avatar #30_2019",
-        "Avatar #33_2019",
-        "Avatar #44_2019",
-        "Avatar #41_2019",
-        "Dream #01_2019",
-        "Dream #02_2019",
-        "Dream #04_2019"
-      ],
-      "themeColor": "#c2acd3",
-      "themeMode": "cool",
-      "slideSeconds": 10,
-      "music": "M04",
-      "volume": 0.5,
-      "startDate": "2026-04-01",
-      "endDate": "2026-12-31"
-    },
 
     {
       "id": "E0011",
       "title": "Marionette",
-      "hall": "hall81",
-      "hallTitle": "81관",
-      "order": 81,
+      "hall": "hall11",
+      "hallTitle": "11관",
+      "order": 21,
       "type": "photo",
       "status": "current",
-      "hidden": true,
       "artist": "김경수",
       "images": ["001.jpg","002.jpg","003.jpg","004.jpg","005.jpg","006.jpg","007.jpg","008.jpg","009.jpg","010.jpg","011.jpg","012.jpg","013.jpg","014.jpg","015.jpg","016.jpg","017.jpg","018.jpg","019.jpg","020.jpg","021.jpg","022.jpg","023.jpg","024.jpg","025.jpg","026.jpg"],
       "captions": [
@@ -102,22 +57,7 @@
       "music": "M09",
       "volume": 0.5,
       "startDate": "2026-04-01",
-      "endDate": "2026-12-31"
-    },
-
-    {
-      "id": "event01",
-      "type": "event",
-      "title": "김경수 아카이브",
-      "hall": "hall90",
-      "hallTitle": "90관",
-      "order": 90,
-      "status": "hidden",
-      "artist": "김경수",
-      "themeColor": "#c6d4e1",
-      "themeMode": "cool",
-      "startDate": "2026-04-01",
-      "endDate": "2026-12-31"
+      "endDate": "2027-06-30"
     },
 
     {
@@ -163,97 +103,22 @@
       "endDate": "2027-02-28"
     },
 
-
     {
-      "id": "E0030",
-      "title": "Landscapes left by Time",
-      "hall": "hall30",
-      "hallTitle": "30관",
-      "order": 30,
-      "type": "photo",
-      "status": "hidden",
-      "artist": "김영균",
-      "images": ["001.jpg","002.jpg","003.jpg","004.jpg","005.jpg","006.jpg","007.jpg","008.jpg","009.jpg","010.jpg","011.jpg","012.jpg","013.jpg","014.jpg","015.jpg","016.jpg","017.jpg"],
-      "captions": [
-        "삶의 향기 I",
-        "삶의 향기 II",
-        "비공감(Unsympathetic)-I",
-        "비공감(Unsympathetic)-II",
-        "공감(Sympathetic)-I",
-        "공감(Sympathetic)-II",
-        "삶의 행로 I",
-        "삶의 행로 II",
-        "모정(慕情) I",
-        "모정(慕情) II",
-        "그리움 모정 I",
-        "그리움 모정 II",
-        "그리움 모정 III",
-        "백 년을 잇는 가업(家業)의 꿈 I",
-        "백 년을 잇는 가업(家業)의 꿈 II",
-        "시간의 스케치 I",
-        "시간의 스케치 II"
-      ],
-      "themeColor": "#b9b7b5",
+      "id": "E0008",
+      "title": "Avatar Reload (Video)",
+      "hall": "hall8",
+      "hallTitle": "8관",
+      "order": 8,
+      "type": "video",
+      "status": "current",
+      "artist": "김경수",
+      "themeColor": "#c6d4e1",
       "themeMode": "cool",
-      "slideSeconds": 10,
-      "music": "M36",
-      "volume": 0.4,
-      "curationVolume":1.0,
-      "fadeDuration":800,
-      "startDate": "2026-04-01",
-      "endDate": "2027-01-19"
+      "startDate": "2026-01-01",
+      "endDate": "2027-03-31"
     },
 
-    {
-      "id": "E0032",
-      "title": "Memory of Flowers",
-      "hall": "hall7",
-      "hallTitle": "7관",
-      "order": 7,
-      "type": "photo",
-      "status": "hidden",
-      "artist": "박찬애",
-      "images": ["001.jpg","002.jpg","003.jpg","004.jpg","005.jpg","006.jpg","007.jpg","008.jpg","009.jpg","010.jpg","011.jpg","012.jpg","013.jpg","014.jpg","015.jpg","016.jpg","017.jpg","018.jpg","019.jpg","020.jpg","021.jpg","022.jpg","023.jpg","024.jpg","025.jpg","026.jpg","027.jpg","028.jpg"],
-      "captions": [
-        "꽃의 기억 #01",
-        "꽃의 기억 #02",
-        "꽃의 기억 #03",
-        "꽃의 기억 #04",
-        "꽃의 기억 #05",
-        "꽃의 기억 #06",
-        "꽃의 기억 #07",
-        "꽃의 기억 #08",
-        "꽃의 기억 #09",
-        "꽃의 기억 #10",
-        "꽃의 기억 #11",
-        "꽃의 기억 #12",
-        "꽃의 기억 #13",
-        "꽃의 기억 #14",
-        "꽃의 기억 #15",
-        "꽃의 기억 #16",
-        "꽃의 기억 #17",
-        "꽃의 기억 #18",
-        "꽃의 기억 #19",
-        "꽃의 기억 #20",
-        "꽃의 기억 #21",
-        "꽃의 기억 #22",
-        "꽃의 기억 #23",
-        "꽃의 기억 #24",
-        "꽃의 기억 #25",
-        "꽃의 기억 #26",
-        "꽃의 기억 #27",
-        "꽃의 기억 #28"
-      ],
-      "themeColor": "#c6b6c9",
-      "themeMode": "warm",
-      "slideSeconds": 10,
-      "music": "M40",
-      "volume": 0.4,
-      "curationVolume":1.0,
-      "fadeDuration":800,
-      "startDate": "2026-09-01",
-      "endDate": "2027-02-09"
-    },
+
 
     {
       "id": "E0034",
@@ -481,23 +346,6 @@
       "startDate": "2026-11-10",
       "endDate": "2027-03-09"
     },
-
-
-    {
-      "id": "E0008",
-      "title": "Avatar Reload (Video)",
-      "hall": "hall47",
-      "hallTitle": "47관",
-      "order": 47,
-      "type": "video",
-      "status": "hidden",
-      "artist": "김경수",
-      "themeColor": "#c6d4e1",
-      "themeMode": "cool",
-      "startDate": "2026-01-01",
-      "endDate": "2027-03-31"
-    },
-
 
     {
       "id": "E0029",
